@@ -148,6 +148,28 @@ In case of conflict:
 
 ---
 
+### 14 · First Principles: Pain Validation
+**Argumentation only · not a specification**
+
+- [`14_FIRST_PRINCIPLES_PAIN_VALIDATION.md`](./14_FIRST_PRINCIPLES_PAIN_VALIDATION.md)  
+  First-principles validation of current-education pain. Pipeline Clock vs Disciplinary Clock. Family and person pain. Non-binding.
+
+- [`14_FIRST_PRINCIPLES_PAIN_VALIDATION_ZH.md`](./14_FIRST_PRINCIPLES_PAIN_VALIDATION_ZH.md)  
+  Chinese communication brief for the same argument. Non-binding.
+
+---
+
+### V1 · High-school cut (argumentation)
+**Not constitutional · first engineering wedge**
+
+- [`AcaPro_V1.0_Engineering_Architecture_2.md`](./AcaPro_V1.0_Engineering_Architecture_2.md)  
+  V1 cut: Intermediate Stage, 3 years, one subject, 学透 as cause, 满分 as result check. Opinion: full OS is the long map, not the first proof.
+
+- [`AcaPro_V1.0_Engineering_Architecture_2_ZH.md`](./AcaPro_V1.0_Engineering_Architecture_2_ZH.md)  
+  Chinese communication brief for the V1 cut. Non-binding.
+
+---
+
 ## Applicability
 
 These documents apply to:
