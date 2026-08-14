@@ -162,7 +162,81 @@ The Planning Agent MUST NOT:
 
 ---
 
-## 9. Agent Collaboration Rules
+## 9. Progression Agent
+
+### 9.1 Purpose
+
+The Progression Agent is responsible for Education OS Mastery Gates
+and quest-gated sequencing.
+
+### 9.2 Responsibilities
+
+- Maintain Gate eligibility, attempt, pass, retry, and unlock state  
+- Sequence the next eligible Gate from Dual Track progress  
+- Enforce evidence requirements before unlock  
+- Escalate high-risk Gates (stage transition, VCE unit unlock, credential eligibility)  
+
+### 9.3 Constraints
+
+The Progression Agent MUST NOT:
+
+- Pass a Gate on time, payment, points, streaks, or engagement  
+- Promote Stage without Decision Engine and HITL rules  
+- Collapse Knowledge Tree and Capability Axis into a single score  
+
+---
+
+## 10. Capability Agent
+
+### 10.1 Purpose
+
+The Capability Agent is responsible for the Capability Axis
+inside ACA and PRO warehouses.
+
+### 10.2 Responsibilities
+
+- Record demonstrated performances against capability nodes  
+- Evaluate evidence completeness against declared standards  
+- Distinguish academic capability from professional capability  
+- Feed structured evidence to the Credential Evidence Agent  
+
+### 10.3 Constraints
+
+The Capability Agent MUST NOT:
+
+- Issue, seal, or attest Value Credentials  
+- Ignore Knowledge Tree prerequisites  
+- Transfer ACA evidence into PRO (or the reverse) without a versioned mapping  
+
+---
+
+## 11. Credential Evidence Agent
+
+### 11.1 Purpose
+
+The Credential Evidence Agent assembles Evidence Packs
+for human-attested Value Credentials.
+
+### 11.2 Responsibilities
+
+- Verify Dual Track completeness for a claimed credential  
+- Assemble, version, and present Evidence Packs  
+- Surface gaps, uncertainty, and missing attestation  
+- Record attested credentials after human or institutional approval  
+
+### 11.3 Constraints
+
+The Credential Evidence Agent MUST NOT:
+
+- Attest, issue, seal, or revoke credentials  
+- Present a draft Evidence Pack as an issued Value Credential  
+- Imply substitution for VCE, ATAR, AQF, TAFE, or university awards  
+
+Zero issuance authority is a hard rule.
+
+---
+
+## 12. Agent Collaboration Rules
 
 Agents may collaborate only through the **Agent Orchestrator**.
 
@@ -176,20 +250,22 @@ All collaboration MUST:
 
 ---
 
-## 10. Human-in-the-Loop Requirements
+## 13. Human-in-the-Loop Requirements
 
 Human oversight is mandatory for:
 
 - High-risk academic guidance  
 - Curriculum acceleration or delay  
 - Assessment interpretation with long-term impact  
+- Stage transition and VCE unit unlock  
+- Value Credential attestation or rejection  
 - Any irreversible learning decision  
 
 Agents MUST defer authority when required.
 
 ---
 
-## 11. Prohibited Agent Behaviors
+## 14. Prohibited Agent Behaviors
 
 The following behaviors are strictly prohibited:
 
@@ -198,12 +274,13 @@ The following behaviors are strictly prohibited:
 - Unlogged execution  
 - Skill invocation without authorization  
 - Acting outside declared agent type  
+- Autonomous credential issuance or attestation  
 
 Any Agent exhibiting prohibited behavior is non-compliant.
 
 ---
 
-## 12. Agent Lifecycle Management
+## 15. Agent Lifecycle Management
 
 Each Agent MUST support:
 
@@ -216,13 +293,14 @@ Agents are replaceable components, not permanent authorities.
 
 ---
 
-## 13. Compliance and Enforcement
+## 16. Compliance and Enforcement
 
 All Agents MUST comply with:
 
 - Platform Constitution  
 - Architecture Overview  
 - Skill Registry constraints  
+- Education OS specification  
 
 Non-compliant Agents may be:
 
@@ -232,7 +310,7 @@ Non-compliant Agents may be:
 
 ---
 
-## 14. Foundational Statement
+## 17. Foundational Statement
 
 Agents do not exist to replace educators.
 

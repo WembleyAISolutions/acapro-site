@@ -49,6 +49,7 @@ Governance applies to:
 - Decision logic and risk handling  
 - Data usage and access  
 - Plugin and third-party integration  
+- Education OS Stage, warehouse, track, Gate, and Value Credential rules  
 
 No component is exempt from governance.
 
@@ -78,6 +79,10 @@ The following versioning rules are mandatory:
 - Patch version: fixes or clarifications  
 
 Agents and Skills MUST declare compatible versions.
+
+Governed engineering artifacts MUST be authored in English.  
+Chinese MAY be used for communication briefs, official aliases, and stakeholder explanation.  
+A Chinese communication document MUST NOT override an English specification.
 
 ---
 

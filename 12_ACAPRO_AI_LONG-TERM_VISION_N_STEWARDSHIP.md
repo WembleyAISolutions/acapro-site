@@ -67,8 +67,13 @@ The platform commits to:
 - Respecting curriculum intent and educator expertise  
 - Avoiding gamification that undermines understanding  
 - Rejecting practices that reduce education to optimization targets  
+- Operating an Education OS in which Mastery Gates unlock on evidence, not engagement  
+- Keeping ACA and PRO warehouses distinct, and Knowledge Tree distinct from Capability Axis  
 
 Learning outcomes take precedence over engagement metrics.
+
+Quest-gated teaching is permitted only as a mastery sequence.
+Points, streaks, and leaderboards MUST NOT decide progress or credentials.
 
 ---
 

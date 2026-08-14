@@ -21,6 +21,9 @@ It exists to:
 All platform implementations, services, and commercial layers  
 **MUST comply with the documents in this repository**.
 
+**Language discipline:** Chinese for communication. English for engineering.  
+Chinese briefs explain. English specifications bind.
+
 ---
 
 ## Constitutional Authority
@@ -31,7 +34,8 @@ In case of conflict:
 
 1. Platform Constitution overrides all other documents  
 2. Architectural and governance specifications override implementations  
-3. Commercial or operational pressure does **not** override constitutional rules  
+3. English engineering documents override Chinese communication briefs  
+4. Commercial or operational pressure does **not** override constitutional rules  
 
 ---
 
@@ -130,6 +134,39 @@ In case of conflict:
 
 - [`12_ACAPRO_AI_LONG-TERM_VISION_N_STEWARDSHIP.md`](./12_ACAPRO_AI_LONG-TERM_VISION_N_STEWARDSHIP.md)  
   Defines the platform’s long-term purpose, stewardship obligations, and protection against governance drift.
+
+---
+
+### 13 · Education OS & VCE Express
+**Learner runtime, Dual Warehouse, Dual Track**
+
+- [`13_ACAPRO_EDUCATION_OS.md`](./13_ACAPRO_EDUCATION_OS.md)  
+  Defines the AcaPro Education OS (教育OS), VCE Express (VCE 直通车), three-stage progression, ACA / PRO Dual Warehouse, Knowledge Tree / Capability Axis Dual Track, quest-gated mastery teaching, and human-attested Value Credentials.
+
+- [`13_EDUCATION_OS_ZH_COMMUNICATION.md`](./13_EDUCATION_OS_ZH_COMMUNICATION.md)  
+  Chinese communication brief. Non-binding. English engineering documents prevail on conflict.
+
+---
+
+### 14 · First Principles: Pain Validation
+**Argumentation only · not a specification**
+
+- [`14_FIRST_PRINCIPLES_PAIN_VALIDATION.md`](./14_FIRST_PRINCIPLES_PAIN_VALIDATION.md)  
+  First-principles validation of current-education pain. Pipeline Clock vs Disciplinary Clock. Family and person pain. Non-binding.
+
+- [`14_FIRST_PRINCIPLES_PAIN_VALIDATION_ZH.md`](./14_FIRST_PRINCIPLES_PAIN_VALIDATION_ZH.md)  
+  Chinese communication brief for the same argument. Non-binding.
+
+---
+
+### V1 · High-school cut (argumentation)
+**Not constitutional · first engineering wedge**
+
+- [`AcaPro_V1.0_Engineering_Architecture_2.md`](./AcaPro_V1.0_Engineering_Architecture_2.md)  
+  V1 cut: Intermediate Stage, 3 years, one subject, 学透 as cause, 满分 as result check. Opinion: full OS is the long map, not the first proof.
+
+- [`AcaPro_V1.0_Engineering_Architecture_2_ZH.md`](./AcaPro_V1.0_Engineering_Architecture_2_ZH.md)  
+  Chinese communication brief for the V1 cut. Non-binding.
 
 ---
 

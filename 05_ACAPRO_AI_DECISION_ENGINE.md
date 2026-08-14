@@ -93,6 +93,9 @@ High-risk Decisions include:
 - Curriculum acceleration or delay  
 - Assessment interpretation with long-term impact  
 - Pathway or subject selection guidance  
+- Education OS Stage promotion  
+- Mastery Gate unlock for VCE units or credential eligibility  
+- Value Credential attestation requests  
 
 High-risk Decisions MUST NOT be delivered  
 without mandatory human review and approval.
@@ -135,10 +138,12 @@ Human involvement is mandatory for:
 - All high-risk Decisions  
 - Any irreversible educational outcome  
 - Any Decision with regulatory, compliance, or credential impact  
+- Value Credential attestation or rejection  
 
 Human reviewers retain final authority.
 
 AI assistance does not transfer responsibility or accountability.
+AI MUST NOT issue Value Credentials.
 
 ---
 

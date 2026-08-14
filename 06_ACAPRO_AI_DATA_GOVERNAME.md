@@ -71,8 +71,13 @@ All data MUST be classified into one of the following categories:
 - Assessment and performance data  
 - Decision and audit data  
 - System and operational data  
+- Education OS state data (Stage, warehouse enrolment, Dual Track progress, Gate history)  
+- Value Credential evidence and attestation data  
 
 Each data category MUST have explicit handling and access rules.
+
+ACA Warehouse data and PRO Warehouse data MUST be stored with
+logical isolation. Cross-warehouse copies require a versioned mapping record.
 
 ---
 

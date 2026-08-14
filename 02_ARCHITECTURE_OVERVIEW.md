@@ -48,6 +48,9 @@ The platform is composed of the following **non-negotiable layers**:
 ```text
 User / Teacher / Parent
         ↓
+Education OS Runtime
+  (Stage · Dual Warehouse · Dual Track · Mastery Gates)
+        ↓
 Agent Interface Layer
         ↓
 Agent Orchestration & Decision Loop
@@ -55,8 +58,10 @@ Agent Orchestration & Decision Loop
 Skill Invocation Layer
         ↓
 LLM / Tool / Knowledge Graph Layer
+  (ACA Warehouse · PRO Warehouse)
         ↓
 Audit, Logging, and Governance
+```
 
 ---
 
@@ -152,7 +157,26 @@ They provide:
 - Misconception and mastery tracking  
 - Versioned syllabus mappings  
 
-### 7.1 Mandatory Constraints
+The Education OS instantiates Knowledge Graphs as two isolated warehouses
+and two tracks. See `13_ACAPRO_EDUCATION_OS.md`.
+
+### 7.1 Dual Warehouse
+
+- **ACA Warehouse** holds academic, syllabus-aligned graphs  
+- **PRO Warehouse** holds professional, occupation-aligned graphs  
+
+Warehouses MUST remain logically isolated.  
+Cross-warehouse influence requires versioned mapping edges.
+
+### 7.2 Dual Track
+
+- **Knowledge Tree** records conceptual mastery  
+- **Capability Axis** records demonstrated performance  
+
+Neither track may substitute for the other.  
+A single composite score MUST NOT replace Dual Track reporting.
+
+### 7.3 Mandatory Constraints
 
 - Agents MUST reference structured knowledge in critical paths  
 - Free-form reasoning is prohibited in high-risk decisions  
@@ -172,6 +196,8 @@ Mandatory human checkpoints apply to:
 - Curriculum acceleration or delay  
 - Assessment interpretation  
 - Any irreversible learning decision  
+- Education OS Stage transition  
+- Value Credential attestation  
 
 ### 8.1 Human Authority Model
 
@@ -220,6 +246,8 @@ This architecture enables AcaPro AI to:
 - Scale across curricula and regions  
 - Support regulation, audit, and compliance  
 - Separate intelligence from execution  
+- Operate as an Education OS from Junior through Advanced Stage  
+- Carry ACA and PRO warehouses without collapsing academic and professional value  
 
 The system is designed for longevity, not short-term optimization.
 

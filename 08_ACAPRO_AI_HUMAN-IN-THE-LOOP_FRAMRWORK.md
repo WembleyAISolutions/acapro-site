@@ -64,9 +64,13 @@ Human involvement is mandatory for:
 - Curriculum acceleration or delay  
 - Assessment interpretation with long-term impact  
 - Subject or pathway selection  
+- Education OS Stage transition  
+- VCE unit or high-stakes Mastery Gate unlock  
+- Value Credential attestation or rejection  
 - Any irreversible educational decision  
 
 Low-risk scenarios MAY proceed without human intervention.
+Practice Gates MAY auto-evaluate. Credential issuance MAY NOT.
 
 ---
 
