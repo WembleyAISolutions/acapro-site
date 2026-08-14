@@ -21,6 +21,9 @@ It exists to:
 All platform implementations, services, and commercial layers  
 **MUST comply with the documents in this repository**.
 
+**Language discipline:** Chinese for communication. English for engineering.  
+Chinese briefs explain. English specifications bind.
+
 ---
 
 ## Constitutional Authority
@@ -138,6 +141,9 @@ In case of conflict:
 
 - [`13_ACAPRO_EDUCATION_OS.md`](./13_ACAPRO_EDUCATION_OS.md)  
   Defines the AcaPro Education OS (教育OS), VCE Express (VCE 直通车), three-stage progression, ACA / PRO Dual Warehouse, Knowledge Tree / Capability Axis Dual Track, quest-gated mastery teaching, and human-attested Value Credentials.
+
+- [`13_EDUCATION_OS_ZH_COMMUNICATION.md`](./13_EDUCATION_OS_ZH_COMMUNICATION.md)  
+  Chinese communication brief. Non-binding. English engineering documents prevail on conflict.
 
 ---
 

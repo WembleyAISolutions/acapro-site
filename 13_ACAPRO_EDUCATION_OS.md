@@ -1,6 +1,6 @@
 # AcaPro Education OS  
 **Document ID:** 13_EDUCATION_OS  
-**Version:** V1.0  
+**Version:** V1.1  
 **Standard:** 2026 Skill / Agent Platform  
 **Status:** Constitutional Specification  
 **Applies To:** All learner-facing pathways, warehouses, tracks, mastery gates, and value credentials within the AcaPro AI platform  
@@ -55,6 +55,15 @@ the Constitution prevails.
 
 The Education OS is **not** a content library, a chatbot, or a score-optimisation engine.  
 It is the governed runtime in which Agents, Skills, warehouses, and tracks operate for a learner.
+
+### 2.1 Language Discipline
+
+- Stakeholder communication MAY use Chinese and the official aliases in this table.  
+- Engineering artifacts MUST use the **Canonical name** column: identifiers, schemas, APIs, Agent types, Skill IDs, logs, and source code.  
+- A Chinese communication brief MAY exist. It is not binding.  
+- Conflict resolution: English constitutional and engineering documents prevail.
+
+See `13_EDUCATION_OS_ZH_COMMUNICATION.md` for the Chinese communication brief.
 
 ---
 

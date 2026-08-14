@@ -80,6 +80,10 @@ The following versioning rules are mandatory:
 
 Agents and Skills MUST declare compatible versions.
 
+Governed engineering artifacts MUST be authored in English.  
+Chinese MAY be used for communication briefs, official aliases, and stakeholder explanation.  
+A Chinese communication document MUST NOT override an English specification.
+
 ---
 
 ## 6. Change Proposal Requirements

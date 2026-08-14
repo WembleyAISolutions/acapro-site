@@ -4,7 +4,7 @@
 **Standard:** 2026 Skill / Agent Platform  
 **Status:** Supreme Authority  
 **Effective Date:** 20 January 2026 (Melbourne Time)  
-**Amended:** 14 August 2026 (Melbourne Time) — Education OS identity, Dual Warehouse / Dual Track scope, and governed Value Credentials (non-breaking)  
+**Amended:** 14 August 2026 (Melbourne Time) — Education OS identity, Dual Warehouse / Dual Track, governed Value Credentials, and language discipline (Chinese communication / English engineering)  
 
 ---
 
@@ -114,6 +114,21 @@ AcaPro AI enforces:
 
 ---
 
+### 4.5 Language Discipline
+
+The platform separates **communication** from **engineering**.
+
+- **Communication (沟通)** MAY be in Chinese, including learner, parent, teacher, institutional, and commercial language, and official aliases.  
+- **Engineering (工程)** MUST be in English, including constitutional specifications, architecture, Agent and Skill identifiers, schemas, APIs, logs, and source code.
+
+Chinese communication documents are **not** a second constitution.  
+If Chinese wording and English engineering specifications conflict, **English engineering documents prevail**.
+
+Official Chinese aliases MAY appear beside English canonical names.  
+They MUST NOT replace English identifiers in runtime, audit, or code.
+
+---
+
 ## 5. Ethical Guardrails
 
 The platform SHALL NEVER:
@@ -220,7 +235,7 @@ Changes to this Constitution require:
 
 | Version | Date | Rationale | Architectural impact |
 | --- | --- | --- | --- |
-| V3.1 | 14 August 2026 | Canonise Education OS, VCE Express, Dual Warehouse / Dual Track, quest-gated mastery, and human-attested Value Credentials | Additive. New specification `13_ACAPRO_EDUCATION_OS.md`. New Agent categories: Progression, Capability, Credential Evidence. Autonomous credential issuance remains prohibited. |
+| V3.1 | 14 August 2026 | Canonise Education OS, VCE Express, Dual Warehouse / Dual Track, quest-gated mastery, human-attested Value Credentials, and language discipline (Chinese communication / English engineering) | Additive. New specification `13_ACAPRO_EDUCATION_OS.md` plus non-binding Chinese brief. New Agent categories: Progression, Capability, Credential Evidence. Autonomous credential issuance remains prohibited. English engineering documents remain the source of truth. |
 
 ---
 
