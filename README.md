@@ -133,6 +133,14 @@ In case of conflict:
 
 ---
 
+### 13 · Education OS & VCE Express
+**Learner runtime, Dual Warehouse, Dual Track**
+
+- [`13_ACAPRO_EDUCATION_OS.md`](./13_ACAPRO_EDUCATION_OS.md)  
+  Defines the AcaPro Education OS (教育OS), VCE Express (VCE 直通车), three-stage progression, ACA / PRO Dual Warehouse, Knowledge Tree / Capability Axis Dual Track, quest-gated mastery teaching, and human-attested Value Credentials.
+
+---
+
 ## Applicability
 
 These documents apply to:

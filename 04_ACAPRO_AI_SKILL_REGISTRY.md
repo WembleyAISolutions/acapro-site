@@ -103,6 +103,14 @@ Every Skill MUST define the following components:
 
 A Skill without a complete specification is invalid and MUST NOT be registered.
 
+Every Skill MUST also declare:
+
+- Warehouse binding: ACA, PRO, or explicit dual-map  
+- Track relevance: Knowledge Tree, Capability Axis, or both  
+
+A Skill bound to one warehouse MUST NOT write the other warehouse
+except through a versioned mapping invoked by an authorized Agent.
+
 ---
 
 ## 6. Risk Classification of Skills
@@ -136,6 +144,8 @@ High-risk Skills include:
 - Curriculum progression or regression impact  
 - Assessment interpretation with long-term consequences  
 - Any action affecting official learning pathways  
+- Stage promotion or VCE unit unlock  
+- Value Credential Evidence Pack finalisation  
 
 High-risk Skills MUST NOT execute without mandatory human-in-the-loop approval.
 
@@ -205,6 +215,7 @@ The following behaviors are strictly prohibited:
 - Hidden logic or undocumented side effects  
 - Authority escalation  
 - Circumventing Agent or Orchestrator control  
+- Autonomous credential issuance or attestation  
 
 Any Skill exhibiting prohibited behavior is non-compliant.
 

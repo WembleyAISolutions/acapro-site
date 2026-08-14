@@ -41,6 +41,7 @@ Compliance applies to:
 - Decision-making and human-in-the-loop enforcement  
 - Data access, usage, retention, and sharing  
 - Plugin and third-party integrations  
+- Education OS Dual Warehouse, Dual Track, Mastery Gate, and Value Credential flows  
 
 No component or workflow is exempt from compliance.
 

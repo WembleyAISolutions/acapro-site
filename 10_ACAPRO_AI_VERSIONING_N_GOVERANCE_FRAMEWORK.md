@@ -49,6 +49,7 @@ Governance applies to:
 - Decision logic and risk handling  
 - Data usage and access  
 - Plugin and third-party integration  
+- Education OS Stage, warehouse, track, Gate, and Value Credential rules  
 
 No component is exempt from governance.
 

@@ -78,6 +78,8 @@ High-risk scenarios include:
 - Curriculum acceleration or delay  
 - Subject or pathway selection guidance  
 - High-stakes examinations (e.g. VCE, ATAR-related decisions)  
+- Education OS Stage transition  
+- Value Credential eligibility and attestation  
 
 High-risk scenarios MUST NOT proceed  
 without mandatory human-in-the-loop approval.
@@ -137,6 +139,8 @@ In high-risk scenarios, AI systems MUST NOT:
 - Encourage irreversible actions without review  
 - Replace educator or institutional authority  
 - Suppress alternative options or dissenting signals  
+- Unlock Mastery Gates without required evidence  
+- Issue, seal, or market Value Credentials as official awards  
 
 Any such behavior is non-compliant.
 
