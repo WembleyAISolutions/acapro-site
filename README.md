@@ -34,7 +34,8 @@ In case of conflict:
 
 1. Platform Constitution overrides all other documents  
 2. Architectural and governance specifications override implementations  
-3. Commercial or operational pressure does **not** override constitutional rules  
+3. English engineering documents override Chinese communication briefs  
+4. Commercial or operational pressure does **not** override constitutional rules  
 
 ---
 
